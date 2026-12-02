@@ -6,25 +6,25 @@ Foundational data pipeline, ontological structuring, and epistemic memory substr
 
 ## Agreed Core Components (10-Item Baseline)
 
-1. **Document Ingestion**
+1. **[01 — Document Ingestion](01_document_ingestion/README.md)**
    - Archive intake, raw PDF preservation, page tracking, and connectors for external corpora/reference archives.
-2. **Text and Table Extraction**
+2. **[02 — Text and Table Extraction](02_text_and_table_extraction/README.md)**
    - Structured extraction of prose, multi-column text, appendices, and complex tabular layouts, including discourse-stance classification (`Asserted`, `Hedged`, `Refuted`, `Quoted_Third_Party`).
-3. **Entity Identification (Canonicalization)**
+3. **[03 — Entity Identification (Canonicalization)](03_entity_identification_canonicalization/README.md)**
    - Mention-level extraction (`Never-Repair` raw span preservation) paired with cross-document alias normalization (e.g., mapping locus, site, and trench variants to canonical IDs) and lifecycle event separation (production vs. use vs. deposition).
-4. **Claim & Evidence Extraction**
+4. **[04 — Claim & Evidence Extraction](04_claim_and_evidence_extraction/README.md)**
    - Binding attributes to entities into verified claim-evidence tuples (`Sample–Lab Code–Date–Error–Material–Stratum`) without syntactic drift or unit stripping.
-5. **Ontology-Based Structuring**
+5. **[05 — Ontology-Based Structuring](05_ontology_based_structuring/README.md)**
    - Mapping records to the 4-tier CIDOC CRM family (`E18/A8` physical context, `S4/S21` field/lab measurements, `D10/D29` digital pipeline provenance, `I2/I5/I7` scholarly inference and belief).
-6. **Source and Citation Provenance**
+6. **[06 — Source and Citation Provenance](06_source_and_citation_provenance/README.md)**
    - Tracing adopted interpretations (`CRMinf: I7`) back to independent primary empirical anchors (`CRMsci: S4/S21`) to prevent citation laundering and consensus inflation.
-7. **Knowledge Graph Construction and Indexing**
+7. **[07 — Knowledge Graph Construction and Indexing](07_knowledge_graph_and_indexing/README.md)**
    - Building and indexing the stratigraphic DAG (Harris Matrix), claim hypergraph, centrality metrics, and cross-modal links.
-8. **Storage and Retrieval Infrastructure**
+8. **[08 — Storage and Retrieval Infrastructure](08_storage_and_retrieval_infra/README.md)**
    - Local compressed persistence (Data Root architecture, Zstd/quantized vectors) and hybrid retrieval (vector similarity + lexical BM25).
-9. **Multimodal Ingestion and Visual Grounding *(includes OCR)***
+9. **[09 — Multimodal Ingestion and Visual Grounding *(includes OCR)*](09_multimodal_ingestion_and_visual_grounding/README.md)**
    - Dual-engine OCR for scanned monographs, raster bounding-box crops (`CRMdig: D29`) for auditability, section drawings, and artifact image embeddings for visual typology.
-10. **Epistemic State & Memory Management**
+10. **[10 — Epistemic State & Memory Management](10_epistemic_state_and_memory/README.md)**
     - Tracking confidence/uncertainty (`b, d, u`) via the 3-axis epistemological vector, active compression of routine background records, and $\mathcal{M}_{\text{incub}}$ quarantine for unresolved anomalies.
 
 ---
